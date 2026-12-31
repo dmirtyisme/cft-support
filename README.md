@@ -1,1 +1,1 @@
-Privacy policy and support pages for Cursor Fitness Tracker. Report problems in Issues.
+Privacy policy and support pages for Fat Pointer. Report problems in Issues.
